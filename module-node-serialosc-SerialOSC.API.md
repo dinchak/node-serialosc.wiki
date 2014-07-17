@@ -15,16 +15,16 @@ SerialOSC
 </dt>
 <dd>
 <div class="description">
-<p>The SerialOSC object represents an instance of
+The SerialOSC object represents an instance of
 serialosc running either on the local computer
-or another computer on the network.</p>
-<p>The following options can be passed:</p>
-<p>opts.host -- the hostname to listen on (default: localhost)
+or another computer on the network.
+The following options can be passed:
+opts.host -- the hostname to listen on (default: localhost)
 opts.port -- the port to listen on (default: 4200);
 opts.serialoscHost -- the hostname serialosc is listening on
 (default localhost)
 opts.serialoscPort -- the port serialosc is listening on
-(default 12002)</p>
+(default 12002)
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -41,15 +41,19 @@ opts.serialoscPort -- the port serialosc is listening on
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last"><p>options object</p></td>
+<td class="description last">options object</td>
 </tr>
 </tbody>
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line44">line 44</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L44">lineno 44</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 </div>
@@ -60,7 +64,7 @@ opts.serialoscPort -- the port serialosc is listening on
 </dt>
 <dd>
 <div class="description">
-<p>An array of all devices that have been seen</p>
+An array of all devices that have been seen
 </div>
 <h5>Type:</h5>
 <ul>
@@ -70,9 +74,13 @@ opts.serialoscPort -- the port serialosc is listening on
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line49">line 49</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L49">lineno 49</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -80,7 +88,7 @@ opts.serialoscPort -- the port serialosc is listening on
 </dt>
 <dd>
 <div class="description">
-<p>An array of all devices that have been seen</p>
+An array of all devices that have been seen
 </div>
 <h5>Type:</h5>
 <ul>
@@ -90,9 +98,13 @@ opts.serialoscPort -- the port serialosc is listening on
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line49">line 49</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L49">lineno 49</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -100,8 +112,8 @@ opts.serialoscPort -- the port serialosc is listening on
 </dt>
 <dd>
 <div class="description">
-<p>The hostname this process listens on
-default: localhost</p>
+The hostname this process listens on
+default: localhost
 </div>
 <h5>Type:</h5>
 <ul>
@@ -111,9 +123,13 @@ default: localhost</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line62">line 62</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L62">lineno 62</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -121,8 +137,8 @@ default: localhost</p>
 </dt>
 <dd>
 <div class="description">
-<p>The hostname this process listens on
-default: localhost</p>
+The hostname this process listens on
+default: localhost
 </div>
 <h5>Type:</h5>
 <ul>
@@ -132,9 +148,13 @@ default: localhost</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line62">line 62</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L62">lineno 62</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -142,8 +162,8 @@ default: localhost</p>
 </dt>
 <dd>
 <div class="description">
-<p>The port number this process listens on
-default: 4200</p>
+The port number this process listens on
+default: 4200
 </div>
 <h5>Type:</h5>
 <ul>
@@ -153,9 +173,13 @@ default: 4200</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line69">line 69</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L69">lineno 69</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -163,8 +187,8 @@ default: 4200</p>
 </dt>
 <dd>
 <div class="description">
-<p>The port number this process listens on
-default: 4200</p>
+The port number this process listens on
+default: 4200
 </div>
 <h5>Type:</h5>
 <ul>
@@ -174,9 +198,13 @@ default: 4200</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line69">line 69</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L69">lineno 69</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -184,8 +212,8 @@ default: 4200</p>
 </dt>
 <dd>
 <div class="description">
-<p>The hostname serialosc is listening on
-default: localhost</p>
+The hostname serialosc is listening on
+default: localhost
 </div>
 <h5>Type:</h5>
 <ul>
@@ -195,9 +223,13 @@ default: localhost</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line76">line 76</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L76">lineno 76</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -205,8 +237,8 @@ default: localhost</p>
 </dt>
 <dd>
 <div class="description">
-<p>The hostname serialosc is listening on
-default: localhost</p>
+The hostname serialosc is listening on
+default: localhost
 </div>
 <h5>Type:</h5>
 <ul>
@@ -216,9 +248,13 @@ default: localhost</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line76">line 76</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L76">lineno 76</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -226,8 +262,8 @@ default: localhost</p>
 </dt>
 <dd>
 <div class="description">
-<p>The port serialosc is listening on
-default: 12002</p>
+The port serialosc is listening on
+default: 12002
 </div>
 <h5>Type:</h5>
 <ul>
@@ -237,9 +273,13 @@ default: 12002</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line83">line 83</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L83">lineno 83</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -247,8 +287,8 @@ default: 12002</p>
 </dt>
 <dd>
 <div class="description">
-<p>The port serialosc is listening on
-default: 12002</p>
+The port serialosc is listening on
+default: 12002
 </div>
 <h5>Type:</h5>
 <ul>
@@ -258,9 +298,13 @@ default: 12002</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line83">line 83</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L83">lineno 83</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 </dl>
@@ -271,15 +315,19 @@ default: 12002</p>
 </dt>
 <dd>
 <div class="description">
-<p>Begin listening for serialosc messages on host/port
+Begin listening for serialosc messages on host/port
 Request a list of devices from serialosc
-Emit 'device:add' and 'device:remove' events</p>
+Emit 'device:add' and 'device:remove' events
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line97">line 97</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L97">lineno 97</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -287,15 +335,19 @@ Emit 'device:add' and 'device:remove' events</p>
 </dt>
 <dd>
 <div class="description">
-<p>Begin listening for serialosc messages on host/port
+Begin listening for serialosc messages on host/port
 Request a list of devices from serialosc
-Emit 'device:add' and 'device:remove' events</p>
+Emit 'device:add' and 'device:remove' events
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line97">line 97</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L97">lineno 97</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 </dl>
@@ -315,16 +367,16 @@ SerialOSC
 </dt>
 <dd>
 <div class="description">
-<p>The SerialOSC object represents an instance of
+The SerialOSC object represents an instance of
 serialosc running either on the local computer
-or another computer on the network.</p>
-<p>The following options can be passed:</p>
-<p>opts.host -- the hostname to listen on (default: localhost)
+or another computer on the network.
+The following options can be passed:
+opts.host -- the hostname to listen on (default: localhost)
 opts.port -- the port to listen on (default: 4200);
 opts.serialoscHost -- the hostname serialosc is listening on
 (default localhost)
 opts.serialoscPort -- the port serialosc is listening on
-(default 12002)</p>
+(default 12002)
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -341,15 +393,19 @@ opts.serialoscPort -- the port serialosc is listening on
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last"><p>options object</p></td>
+<td class="description last">options object</td>
 </tr>
 </tbody>
 </table>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line44">line 44</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L44">lineno 44</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 </div>
@@ -360,7 +416,7 @@ opts.serialoscPort -- the port serialosc is listening on
 </dt>
 <dd>
 <div class="description">
-<p>An array of all devices that have been seen</p>
+An array of all devices that have been seen
 </div>
 <h5>Type:</h5>
 <ul>
@@ -370,9 +426,13 @@ opts.serialoscPort -- the port serialosc is listening on
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line49">line 49</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L49">lineno 49</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -380,7 +440,7 @@ opts.serialoscPort -- the port serialosc is listening on
 </dt>
 <dd>
 <div class="description">
-<p>An array of all devices that have been seen</p>
+An array of all devices that have been seen
 </div>
 <h5>Type:</h5>
 <ul>
@@ -390,9 +450,13 @@ opts.serialoscPort -- the port serialosc is listening on
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line49">line 49</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L49">lineno 49</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -400,8 +464,8 @@ opts.serialoscPort -- the port serialosc is listening on
 </dt>
 <dd>
 <div class="description">
-<p>The hostname this process listens on
-default: localhost</p>
+The hostname this process listens on
+default: localhost
 </div>
 <h5>Type:</h5>
 <ul>
@@ -411,9 +475,13 @@ default: localhost</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line62">line 62</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L62">lineno 62</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -421,8 +489,8 @@ default: localhost</p>
 </dt>
 <dd>
 <div class="description">
-<p>The hostname this process listens on
-default: localhost</p>
+The hostname this process listens on
+default: localhost
 </div>
 <h5>Type:</h5>
 <ul>
@@ -432,9 +500,13 @@ default: localhost</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line62">line 62</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L62">lineno 62</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -442,8 +514,8 @@ default: localhost</p>
 </dt>
 <dd>
 <div class="description">
-<p>The port number this process listens on
-default: 4200</p>
+The port number this process listens on
+default: 4200
 </div>
 <h5>Type:</h5>
 <ul>
@@ -453,9 +525,13 @@ default: 4200</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line69">line 69</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L69">lineno 69</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -463,8 +539,8 @@ default: 4200</p>
 </dt>
 <dd>
 <div class="description">
-<p>The port number this process listens on
-default: 4200</p>
+The port number this process listens on
+default: 4200
 </div>
 <h5>Type:</h5>
 <ul>
@@ -474,9 +550,13 @@ default: 4200</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line69">line 69</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L69">lineno 69</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -484,8 +564,8 @@ default: 4200</p>
 </dt>
 <dd>
 <div class="description">
-<p>The hostname serialosc is listening on
-default: localhost</p>
+The hostname serialosc is listening on
+default: localhost
 </div>
 <h5>Type:</h5>
 <ul>
@@ -495,9 +575,13 @@ default: localhost</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line76">line 76</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L76">lineno 76</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -505,8 +589,8 @@ default: localhost</p>
 </dt>
 <dd>
 <div class="description">
-<p>The hostname serialosc is listening on
-default: localhost</p>
+The hostname serialosc is listening on
+default: localhost
 </div>
 <h5>Type:</h5>
 <ul>
@@ -516,9 +600,13 @@ default: localhost</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line76">line 76</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L76">lineno 76</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -526,8 +614,8 @@ default: localhost</p>
 </dt>
 <dd>
 <div class="description">
-<p>The port serialosc is listening on
-default: 12002</p>
+The port serialosc is listening on
+default: 12002
 </div>
 <h5>Type:</h5>
 <ul>
@@ -537,9 +625,13 @@ default: 12002</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line83">line 83</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L83">lineno 83</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -547,8 +639,8 @@ default: 12002</p>
 </dt>
 <dd>
 <div class="description">
-<p>The port serialosc is listening on
-default: 12002</p>
+The port serialosc is listening on
+default: 12002
 </div>
 <h5>Type:</h5>
 <ul>
@@ -558,9 +650,13 @@ default: 12002</p>
 </ul>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line83">line 83</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L83">lineno 83</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 </dl>
@@ -571,15 +667,19 @@ default: 12002</p>
 </dt>
 <dd>
 <div class="description">
-<p>Begin listening for serialosc messages on host/port
+Begin listening for serialosc messages on host/port
 Request a list of devices from serialosc
-Emit 'device:add' and 'device:remove' events</p>
+Emit 'device:add' and 'device:remove' events
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line97">line 97</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L97">lineno 97</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 <dt>
@@ -587,15 +687,19 @@ Emit 'device:add' and 'device:remove' events</p>
 </dt>
 <dd>
 <div class="description">
-<p>Begin listening for serialosc messages on host/port
+Begin listening for serialosc messages on host/port
 Request a list of devices from serialosc
-Emit 'device:add' and 'device:remove' events</p>
+Emit 'device:add' and 'device:remove' events
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy"><li>
-<a href="index.js.html">index.js</a>, <a href="index.js.html#line97">line 97</a>
-</li></ul></dd>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L97">lineno 97</a>
+</li>
+</ul></dd>
 </dl>
 </dd>
 </dl>
