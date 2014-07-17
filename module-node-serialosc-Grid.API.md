@@ -1085,6 +1085,94 @@ Grid
 </ul></dd>
 </dl>
 </dd>
+<dt>
+<h4 class="name" id="setTilt"><span class="type-signature"></span>setTilt<span class="signature">(n, s)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Enables or disables tilt sensor n</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>n</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>sensor number</p></td>
+</tr>
+<tr>
+<td class="name"><code>s</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>0 to disable, 1 to enable</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L389">lineno 389</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="setTilt"><span class="type-signature"></span>setTilt<span class="signature">(n, s)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Enables or disables tilt sensor n</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>n</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>sensor number</p></td>
+</tr>
+<tr>
+<td class="name"><code>s</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>0 to disable, 1 to enable</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L389">lineno 389</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
 </dl>
 </article>
 </section>
@@ -2168,6 +2256,94 @@ Grid
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L59">lineno 59</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="setTilt"><span class="type-signature"></span>setTilt<span class="signature">(n, s)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Enables or disables tilt sensor n</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>n</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>sensor number</p></td>
+</tr>
+<tr>
+<td class="name"><code>s</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>0 to disable, 1 to enable</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L389">lineno 389</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="setTilt"><span class="type-signature"></span>setTilt<span class="signature">(n, s)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Enables or disables tilt sensor n</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>n</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>sensor number</p></td>
+</tr>
+<tr>
+<td class="name"><code>s</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>0 to disable, 1 to enable</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L389">lineno 389</a>
 </li>
 </ul></dd>
 </dl>
