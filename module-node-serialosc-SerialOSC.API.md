@@ -15,16 +15,16 @@ SerialOSC
 </dt>
 <dd>
 <div class="description">
-The SerialOSC object represents an instance of
+<p>The SerialOSC object represents an instance of
 serialosc running either on the local computer
-or another computer on the network.
-The following options can be passed:
-opts.host -- the hostname to listen on (default: localhost)
+or another computer on the network.</p>
+<p>The following options can be passed:</p>
+<p>opts.host -- the hostname to listen on (default: localhost)
 opts.port -- the port to listen on (default: 4200);
 opts.serialoscHost -- the hostname serialosc is listening on
 (default localhost)
 opts.serialoscPort -- the port serialosc is listening on
-(default 12002)
+(default 12002)</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -41,7 +41,7 @@ opts.serialoscPort -- the port serialosc is listening on
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last">options object</td>
+<td class="description last"><p>options object</p></td>
 </tr>
 </tbody>
 </table>
@@ -64,31 +64,7 @@ opts.serialoscPort -- the port serialosc is listening on
 </dt>
 <dd>
 <div class="description">
-An array of all devices that have been seen
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Array</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L49">lineno 49</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="devices"><span class="type-signature"></span>devices<span class="type-signature"> :Array</span></h4>
-</dt>
-<dd>
-<div class="description">
-An array of all devices that have been seen
+<p>An array of all devices that have been seen</p>
 </div>
 <h5>Type:</h5>
 <ul>
@@ -112,33 +88,8 @@ An array of all devices that have been seen
 </dt>
 <dd>
 <div class="description">
-The hostname this process listens on
-default: localhost
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">String</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L62">lineno 62</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="host"><span class="type-signature"></span>host<span class="type-signature"> :String</span></h4>
-</dt>
-<dd>
-<div class="description">
-The hostname this process listens on
-default: localhost
+<p>The hostname this process listens on
+default: localhost</p>
 </div>
 <h5>Type:</h5>
 <ul>
@@ -162,33 +113,8 @@ default: localhost
 </dt>
 <dd>
 <div class="description">
-The port number this process listens on
-default: 4200
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Number</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L69">lineno 69</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="port"><span class="type-signature"></span>port<span class="type-signature"> :Number</span></h4>
-</dt>
-<dd>
-<div class="description">
-The port number this process listens on
-default: 4200
+<p>The port number this process listens on
+default: 4200</p>
 </div>
 <h5>Type:</h5>
 <ul>
@@ -212,33 +138,8 @@ default: 4200
 </dt>
 <dd>
 <div class="description">
-The hostname serialosc is listening on
-default: localhost
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">String</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L76">lineno 76</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscHost"><span class="type-signature"></span>serialoscHost<span class="type-signature"> :String</span></h4>
-</dt>
-<dd>
-<div class="description">
-The hostname serialosc is listening on
-default: localhost
+<p>The hostname serialosc is listening on
+default: localhost</p>
 </div>
 <h5>Type:</h5>
 <ul>
@@ -262,33 +163,8 @@ default: localhost
 </dt>
 <dd>
 <div class="description">
-The port serialosc is listening on
-default: 12002
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Number</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L83">lineno 83</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscPort"><span class="type-signature"></span>serialoscPort<span class="type-signature"> :Number</span></h4>
-</dt>
-<dd>
-<div class="description">
-The port serialosc is listening on
-default: 12002
+<p>The port serialosc is listening on
+default: 12002</p>
 </div>
 <h5>Type:</h5>
 <ul>
@@ -315,381 +191,9 @@ default: 12002
 </dt>
 <dd>
 <div class="description">
-Begin listening for serialosc messages on host/port
+<p>Begin listening for serialosc messages on host/port
 Request a list of devices from serialosc
-Emit 'device:add' and 'device:remove' events
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L97">lineno 97</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="start"><span class="type-signature"></span>start<span class="signature">()</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-Begin listening for serialosc messages on host/port
-Request a list of devices from serialosc
-Emit 'device:add' and 'device:remove' events
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L97">lineno 97</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-</dl>
-</article>
-</section>
-<section>
-<header>
-<h2>
-<span class="ancestors"><a href="module-node-serialosc.html">node-serialosc</a>~</span>
-SerialOSC
-</h2>
-</header>
-<article>
-<div class="container-overview">
-<dt>
-<h4 class="name" id="SerialOSC"><span class="type-signature"></span>new SerialOSC<span class="signature">(opts)</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-The SerialOSC object represents an instance of
-serialosc running either on the local computer
-or another computer on the network.
-The following options can be passed:
-opts.host -- the hostname to listen on (default: localhost)
-opts.port -- the port to listen on (default: 4200);
-opts.serialoscHost -- the hostname serialosc is listening on
-(default localhost)
-opts.serialoscPort -- the port serialosc is listening on
-(default 12002)
-</div>
-<h5>Parameters:</h5>
-<table class="params">
-<thead>
-<tr>
-<th>Name</th>
-<th>Type</th>
-<th class="last">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="name"><code>opts</code></td>
-<td class="type">
-<span class="param-type">Object</span>
-</td>
-<td class="description last">options object</td>
-</tr>
-</tbody>
-</table>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L44">lineno 44</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-</div>
-<h3 class="subsection-title">Members</h3>
-<dl>
-<dt>
-<h4 class="name" id="devices"><span class="type-signature"></span>devices<span class="type-signature"> :Array</span></h4>
-</dt>
-<dd>
-<div class="description">
-An array of all devices that have been seen
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Array</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L49">lineno 49</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="devices"><span class="type-signature"></span>devices<span class="type-signature"> :Array</span></h4>
-</dt>
-<dd>
-<div class="description">
-An array of all devices that have been seen
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Array</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L49">lineno 49</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="host"><span class="type-signature"></span>host<span class="type-signature"> :String</span></h4>
-</dt>
-<dd>
-<div class="description">
-The hostname this process listens on
-default: localhost
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">String</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L62">lineno 62</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="host"><span class="type-signature"></span>host<span class="type-signature"> :String</span></h4>
-</dt>
-<dd>
-<div class="description">
-The hostname this process listens on
-default: localhost
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">String</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L62">lineno 62</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="port"><span class="type-signature"></span>port<span class="type-signature"> :Number</span></h4>
-</dt>
-<dd>
-<div class="description">
-The port number this process listens on
-default: 4200
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Number</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L69">lineno 69</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="port"><span class="type-signature"></span>port<span class="type-signature"> :Number</span></h4>
-</dt>
-<dd>
-<div class="description">
-The port number this process listens on
-default: 4200
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Number</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L69">lineno 69</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscHost"><span class="type-signature"></span>serialoscHost<span class="type-signature"> :String</span></h4>
-</dt>
-<dd>
-<div class="description">
-The hostname serialosc is listening on
-default: localhost
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">String</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L76">lineno 76</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscHost"><span class="type-signature"></span>serialoscHost<span class="type-signature"> :String</span></h4>
-</dt>
-<dd>
-<div class="description">
-The hostname serialosc is listening on
-default: localhost
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">String</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L76">lineno 76</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscPort"><span class="type-signature"></span>serialoscPort<span class="type-signature"> :Number</span></h4>
-</dt>
-<dd>
-<div class="description">
-The port serialosc is listening on
-default: 12002
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Number</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L83">lineno 83</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscPort"><span class="type-signature"></span>serialoscPort<span class="type-signature"> :Number</span></h4>
-</dt>
-<dd>
-<div class="description">
-The port serialosc is listening on
-default: 12002
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">Number</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L83">lineno 83</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-</dl>
-<h3 class="subsection-title">Methods</h3>
-<dl>
-<dt>
-<h4 class="name" id="start"><span class="type-signature"></span>start<span class="signature">()</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-Begin listening for serialosc messages on host/port
-Request a list of devices from serialosc
-Emit 'device:add' and 'device:remove' events
-</div>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js">index.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/index.js#L97">lineno 97</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="start"><span class="type-signature"></span>start<span class="signature">()</span><span class="type-signature"></span></h4>
-</dt>
-<dd>
-<div class="description">
-Begin listening for serialosc messages on host/port
-Request a list of devices from serialosc
-Emit 'device:add' and 'device:remove' events
+Emit 'device:add' and 'device:remove' events</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>

@@ -15,10 +15,10 @@ Device
 </dt>
 <dd>
 <div class="description">
-A Device represents either an arc or a grid connected to serialosc
-The following properties can be passed as options or will be provided
-by serialosc as the result of a /sys/info call.
-host       - the hostname to listen on (default: localhost)
+<p>A Device represents either an arc or a grid connected to serialosc</p>
+<p>The following properties can be passed as options or will be provided
+by serialosc as the result of a /sys/info call.</p>
+<p>host       - the hostname to listen on (default: localhost)
 port       - the port to listen on (default: random between 1024-65535)
 id         - The id of the device (ie. m128-302, provided by serialosc)
 type       - The type of device, grid or arc
@@ -28,7 +28,7 @@ devicePort - the port the device is listening on (ie. 38717, provided by serialo
 sizeX      - the width of the device (ie. 16)
 sizeY      - the height of the device (ie. 8)
 prefix     - the prefix of the device (ie. /monome)
-connected  - true after device is ready to use
+connected  - true after device is ready to use</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -49,7 +49,7 @@ connected  - true after device is ready to use
 </dt>
 <dd>
 <div class="description">
-Configure device
+<p>Configure device</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -66,7 +66,7 @@ Configure device
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last">[description]</td>
+<td class="description last"><p>[description]</p></td>
 </tr>
 </tbody>
 </table>
@@ -86,10 +86,10 @@ Configure device
 </dt>
 <dd>
 <div class="description">
-Begin listening on a host/port to respond to device messages
+<p>Begin listening on a host/port to respond to device messages
 Setup listeners for /sys messages
 Set the device's port and hostname
-Send /sys/info to get device information
+Send /sys/info to get device information</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -107,7 +107,7 @@ Send /sys/info to get device information
 </dt>
 <dd>
 <div class="description">
-Called when the device is unplugged
+<p>Called when the device is unplugged</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>

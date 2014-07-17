@@ -15,7 +15,7 @@ Grid
 </dt>
 <dd>
 <div class="description">
-Handler for grid devices
+<p>Handler for grid devices</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -36,8 +36,8 @@ Handler for grid devices
 </dt>
 <dd>
 <div class="description">
-Add prefix-based listeners
-Called when the prefix is changed
+<p>Add prefix-based listeners
+Called when the prefix is changed</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -55,7 +55,7 @@ Called when the prefix is changed
 </dt>
 <dd>
 <div class="description">
-Set all of device's leds to off or on
+<p>Set all of device's leds to off or on</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -72,7 +72,7 @@ Set all of device's leds to off or on
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">0 for off, 1 for on</td>
+<td class="description last"><p>0 for off, 1 for on</p></td>
 </tr>
 </tbody>
 </table>
@@ -92,8 +92,8 @@ Set all of device's leds to off or on
 </dt>
 <dd>
 <div class="description">
-Set a column of leds
-You can send an optional 4th argument for the 2nd quad bitmask
+<p>Set a column of leds
+You can send an optional 4th argument for the 2nd quad bitmask</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -110,21 +110,21 @@ You can send an optional 4th argument for the 2nd quad bitmask
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">column number</td>
+<td class="description last"><p>column number</p></td>
 </tr>
 <tr>
 <td class="name"><code>yOffset</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">quad offset</td>
+<td class="description last"><p>quad offset</p></td>
 </tr>
 <tr>
 <td class="name"><code>s</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">bitmask of first 8 led states</td>
+<td class="description last"><p>bitmask of first 8 led states</p></td>
 </tr>
 </tbody>
 </table>
@@ -144,7 +144,7 @@ You can send an optional 4th argument for the 2nd quad bitmask
 </dt>
 <dd>
 <div class="description">
-Sets the grid led intensity
+<p>Sets the grid led intensity</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -161,7 +161,7 @@ Sets the grid led intensity
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">intensity level (0-15)</td>
+<td class="description last"><p>intensity level (0-15)</p></td>
 </tr>
 </tbody>
 </table>
@@ -181,7 +181,7 @@ Sets the grid led intensity
 </dt>
 <dd>
 <div class="description">
-Set all of device's led intensity levels to l
+<p>Set all of device's led intensity levels to l</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -198,7 +198,7 @@ Set all of device's led intensity levels to l
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">intensity level</td>
+<td class="description last"><p>intensity level</p></td>
 </tr>
 </tbody>
 </table>
@@ -218,8 +218,8 @@ Set all of device's led intensity levels to l
 </dt>
 <dd>
 <div class="description">
-Set a column of leds
-You can send an optional 4th argument for the 2nd quad bitmask
+<p>Set a column of leds
+You can send an optional 4th argument for the 2nd quad bitmask</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -236,21 +236,21 @@ You can send an optional 4th argument for the 2nd quad bitmask
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">column number</td>
+<td class="description last"><p>column number</p></td>
 </tr>
 <tr>
 <td class="name"><code>yOffset</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">quad offset</td>
+<td class="description last"><p>quad offset</p></td>
 </tr>
 <tr>
 <td class="name"><code>levels</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">array of led levels</td>
+<td class="description last"><p>array of led levels</p></td>
 </tr>
 </tbody>
 </table>
@@ -270,8 +270,8 @@ You can send an optional 4th argument for the 2nd quad bitmask
 </dt>
 <dd>
 <div class="description">
-Update the intensity of an 8x8 quad of leds, example:
-map(0, 0, [
+<p>Update the intensity of an 8x8 quad of leds, example:</p>
+<p>map(0, 0, [
 16, 16, 16, 16, 16, 16, 16, 16,
 16, 16, 16, 16, 16, 16, 16, 16,
 16, 16, 16, 16, 16, 16, 16, 16,
@@ -280,7 +280,7 @@ map(0, 0, [
 16, 16, 16, 16, 16, 16, 16, 16,
 16, 16, 16, 16, 16, 16, 16, 16,
 16, 16, 16, 16, 16, 16, 16, 16
-]);
+]);</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -297,21 +297,21 @@ map(0, 0, [
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">x offset of target quad in multiples of 8</td>
+<td class="description last"><p>x offset of target quad in multiples of 8</p></td>
 </tr>
 <tr>
 <td class="name"><code>yOffset</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">y offset of target quad in multiples of 8</td>
+<td class="description last"><p>y offset of target quad in multiples of 8</p></td>
 </tr>
 <tr>
 <td class="name"><code>arr</code></td>
 <td class="type">
 <span class="param-type">Array</span>
 </td>
-<td class="description last">array of 64 led level values (0-15)</td>
+<td class="description last"><p>array of 64 led level values (0-15)</p></td>
 </tr>
 </tbody>
 </table>
@@ -331,8 +331,8 @@ map(0, 0, [
 </dt>
 <dd>
 <div class="description">
-Set a row of led levels
-You can send an optional 4th argument for the 2nd quad bitmask
+<p>Set a row of led levels
+You can send an optional 4th argument for the 2nd quad bitmask</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -349,21 +349,21 @@ You can send an optional 4th argument for the 2nd quad bitmask
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">quad offset</td>
+<td class="description last"><p>quad offset</p></td>
 </tr>
 <tr>
 <td class="name"><code>y</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">row number</td>
+<td class="description last"><p>row number</p></td>
 </tr>
 <tr>
 <td class="name"><code>levels</code></td>
 <td class="type">
 <span class="param-type">Array</span>
 </td>
-<td class="description last">array of led levels</td>
+<td class="description last"><p>array of led levels</p></td>
 </tr>
 </tbody>
 </table>
@@ -383,10 +383,10 @@ You can send an optional 4th argument for the 2nd quad bitmask
 </dt>
 <dd>
 <div class="description">
-Sets a single led's intensity
-Can be called two ways:
-set(x, y, l);
-set({x: x, y: y, i: l});
+<p>Sets a single led's intensity
+Can be called two ways:</p>
+<p>set(x, y, l);
+set({x: x, y: y, i: l});</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -403,7 +403,7 @@ set({x: x, y: y, i: l});
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last">press data</td>
+<td class="description last"><p>press data</p></td>
 </tr>
 </tbody>
 </table>
@@ -423,9 +423,9 @@ set({x: x, y: y, i: l});
 </dt>
 <dd>
 <div class="description">
-Update an 8x8 quad of leds
-Can be called two ways:
-map(0, 0, [
+<p>Update an 8x8 quad of leds
+Can be called two ways:</p>
+<p>map(0, 0, [
 [0, 1, 0, 1, 0, 1, 0, 1],
 [0, 1, 0, 1, 0, 1, 0, 1],
 [0, 1, 0, 1, 0, 1, 0, 1],
@@ -434,11 +434,11 @@ map(0, 0, [
 [0, 1, 0, 1, 0, 1, 0, 1],
 [0, 1, 0, 1, 0, 1, 0, 1],
 [0, 1, 0, 1, 0, 1, 0, 1]
-]);
-or
-map(0, 0, [
+]);</p>
+<p>or</p>
+<p>map(0, 0, [
 255, 255, 255, 255, 255, 255, 255, 255
-]);
+]);</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -455,21 +455,21 @@ map(0, 0, [
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">x offset of target quad in multiples of 8</td>
+<td class="description last"><p>x offset of target quad in multiples of 8</p></td>
 </tr>
 <tr>
 <td class="name"><code>yOffset</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">y offset of target quad in multiples of 8</td>
+<td class="description last"><p>y offset of target quad in multiples of 8</p></td>
 </tr>
 <tr>
 <td class="name"><code>arr</code></td>
 <td class="type">
 <span class="param-type">Array</span>
 </td>
-<td class="description last">1 or 2 dimensional array of led values</td>
+<td class="description last"><p>1 or 2 dimensional array of led values</p></td>
 </tr>
 </tbody>
 </table>
@@ -489,8 +489,8 @@ map(0, 0, [
 </dt>
 <dd>
 <div class="description">
-Remove existing prefix-based listeners
-Called when the prefix is changed
+<p>Remove existing prefix-based listeners
+Called when the prefix is changed</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -508,8 +508,8 @@ Called when the prefix is changed
 </dt>
 <dd>
 <div class="description">
-Set a row of leds
-You can send an optional 4th argument for the 2nd quad bitmask
+<p>Set a row of leds
+You can send an optional 4th argument for the 2nd quad bitmask</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -526,21 +526,21 @@ You can send an optional 4th argument for the 2nd quad bitmask
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">quad offset</td>
+<td class="description last"><p>quad offset</p></td>
 </tr>
 <tr>
 <td class="name"><code>y</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">row number</td>
+<td class="description last"><p>row number</p></td>
 </tr>
 <tr>
 <td class="name"><code>s</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">bitmask of first 8 led states</td>
+<td class="description last"><p>bitmask of first 8 led states</p></td>
 </tr>
 </tbody>
 </table>
@@ -560,10 +560,10 @@ You can send an optional 4th argument for the 2nd quad bitmask
 </dt>
 <dd>
 <div class="description">
-Sets a single led's state to off or on
-Can be called two ways:
-set(x, y, s);
-set({x: x, y: y, s: s});
+<p>Sets a single led's state to off or on
+Can be called two ways:</p>
+<p>set(x, y, s);
+set({x: x, y: y, s: s});</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -580,7 +580,7 @@ set({x: x, y: y, s: s});
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last">press data</td>
+<td class="description last"><p>press data</p></td>
 </tr>
 </tbody>
 </table>
@@ -600,7 +600,7 @@ set({x: x, y: y, s: s});
 </dt>
 <dd>
 <div class="description">
-Enables or disables tilt sensor n
+<p>Enables or disables tilt sensor n</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -617,14 +617,14 @@ Enables or disables tilt sensor n
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">sensor number</td>
+<td class="description last"><p>sensor number</p></td>
 </tr>
 <tr>
 <td class="name"><code>s</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">0 to disable, 1 to enable</td>
+<td class="description last"><p>0 to disable, 1 to enable</p></td>
 </tr>
 </tbody>
 </table>

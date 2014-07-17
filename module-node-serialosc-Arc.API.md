@@ -15,7 +15,7 @@ Arc
 </dt>
 <dd>
 <div class="description">
-Handler for arc devices
+<p>Handler for arc devices</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -36,8 +36,8 @@ Handler for arc devices
 </dt>
 <dd>
 <div class="description">
-Add prefix-based listeners
-Called when the prefix is changed
+<p>Add prefix-based listeners
+Called when the prefix is changed</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -55,7 +55,7 @@ Called when the prefix is changed
 </dt>
 <dd>
 <div class="description">
-Set all leds on encoder n to level l
+<p>Set all leds on encoder n to level l</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -72,14 +72,14 @@ Set all leds on encoder n to level l
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">encoder</td>
+<td class="description last"><p>encoder</p></td>
 </tr>
 <tr>
 <td class="name"><code>l</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">level</td>
+<td class="description last"><p>level</p></td>
 </tr>
 </tbody>
 </table>
@@ -99,7 +99,7 @@ Set all leds on encoder n to level l
 </dt>
 <dd>
 <div class="description">
-Set leds on encoder n to levels array
+<p>Set leds on encoder n to levels array</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -116,14 +116,14 @@ Set leds on encoder n to levels array
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">encoder</td>
+<td class="description last"><p>encoder</p></td>
 </tr>
 <tr>
 <td class="name"><code>levels</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">array of 64 led levels</td>
+<td class="description last"><p>array of 64 led levels</p></td>
 </tr>
 </tbody>
 </table>
@@ -143,7 +143,7 @@ Set leds on encoder n to levels array
 </dt>
 <dd>
 <div class="description">
-Sets leds x1 through x2 to level l on encoder n
+<p>Sets leds x1 through x2 to level l on encoder n</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -160,28 +160,28 @@ Sets leds x1 through x2 to level l on encoder n
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">encoder</td>
+<td class="description last"><p>encoder</p></td>
 </tr>
 <tr>
 <td class="name"><code>x1</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">start led</td>
+<td class="description last"><p>start led</p></td>
 </tr>
 <tr>
 <td class="name"><code>x2</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">end led</td>
+<td class="description last"><p>end led</p></td>
 </tr>
 <tr>
 <td class="name"><code>l</code></td>
 <td class="type">
 <span class="param-type">Number</span>
 </td>
-<td class="description last">level</td>
+<td class="description last"><p>level</p></td>
 </tr>
 </tbody>
 </table>
@@ -201,8 +201,8 @@ Sets leds x1 through x2 to level l on encoder n
 </dt>
 <dd>
 <div class="description">
-Remove existing prefix-based listeners
-Called when the prefix is changed
+<p>Remove existing prefix-based listeners
+Called when the prefix is changed</p>
 </div>
 <dl class="details">
 <dt class="tag-source">Source:</dt>
@@ -220,8 +220,8 @@ Called when the prefix is changed
 </dt>
 <dd>
 <div class="description">
-Set one led, data format is:
-{n: encoder number, x: led number, l: led level}
+<p>Set one led, data format is:
+{n: encoder number, x: led number, l: led level}</p>
 </div>
 <h5>Parameters:</h5>
 <table class="params">
@@ -238,7 +238,7 @@ Set one led, data format is:
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last">{n:encoder, x:led, l:level}</td>
+<td class="description last"><p>{n:encoder, x:led, l:level}</p></td>
 </tr>
 </tbody>
 </table>
