@@ -88,7 +88,7 @@ default: localhost</p>
 <dd>
 <div class="description">
 <p>The port number this process listens on
-default: 4200</p>
+default: random port number</p>
 </div>
 <h5>Type:</h5>
 <ul>
@@ -153,6 +153,31 @@ default: 12002</p>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L93">lineno 93</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="startDevices"><span class="type-signature"></span>startDevices<span class="type-signature"> :Boolean</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Automatically start / initalize devices when discovered
+default: true</p>
+</div>
+<h5>Type:</h5>
+<ul>
+<li>
+<span class="param-type">Boolean</span>
+</li>
+</ul>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L100">lineno 100</a>
 </li>
 </ul></dd>
 </dl>
