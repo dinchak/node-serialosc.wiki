@@ -25,8 +25,9 @@ type       - The type of device, grid or arc
 model      - The model of device (ie. monome 128, provided by serialosc)
 deviceHost - the hostname the device is listening on (ie. localhost, provided by serialosc)
 devicePort - the port the device is listening on (ie. 38717, provided by serialosc)
-sizeX      - the width of the device (ie. 16)
-sizeY      - the height of the device (ie. 8)
+sizeX      - the width of a grid device (ie. 16)
+sizeY      - the height of a grid device (ie. 8)
+encoders   - the number of encoders for an arc device (ie. 4)
 prefix     - the prefix of the device (ie. /monome)
 connected  - true after device is ready to use</p>
 </div>
@@ -36,7 +37,7 @@ connected  - true after device is ready to use</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L30">lineno 30</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L32">lineno 32</a>
 </li>
 </ul></dd>
 </dl>
@@ -76,7 +77,44 @@ connected  - true after device is ready to use</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L41">lineno 41</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L43">lineno 43</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="setRotation"><span class="type-signature"></span>setRotation<span class="signature">(r)</span><span class="type-signature"></span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Sets a device's rotation</p>
+</div>
+<h5>Parameters:</h5>
+<table class="params">
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th class="last">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="name"><code>r</code></td>
+<td class="type">
+<span class="param-type">Number</span>
+</td>
+<td class="description last"><p>new rotation value (0, 90, 180, 270)</p></td>
+</tr>
+</tbody>
+</table>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L172">lineno 172</a>
 </li>
 </ul></dd>
 </dl>
@@ -97,7 +135,7 @@ Send /sys/info to get device information</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L64">lineno 64</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L66">lineno 66</a>
 </li>
 </ul></dd>
 </dl>
@@ -115,7 +153,7 @@ Send /sys/info to get device information</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L162">lineno 162</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L164">lineno 164</a>
 </li>
 </ul></dd>
 </dl>

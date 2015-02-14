@@ -238,7 +238,7 @@ Called when the prefix is changed</p>
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last"><p>{n:encoder, x:led, l:level}</p></td>
+<td class="description last"><p>{n: encoder, x: led, l: level}</p></td>
 </tr>
 </tbody>
 </table>
