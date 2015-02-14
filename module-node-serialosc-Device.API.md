@@ -67,7 +67,7 @@ connected  - true after device is ready to use</p>
 <td class="type">
 <span class="param-type">Object</span>
 </td>
-<td class="description last"><p>[description]</p></td>
+<td class="description last"><p>configuration options</p></td>
 </tr>
 </tbody>
 </table>
