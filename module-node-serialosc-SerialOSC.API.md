@@ -25,7 +25,7 @@ or another computer on the network.</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L34">lineno 34</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L21">lineno 21</a>
 </li>
 </ul></dd>
 </dl>
@@ -52,7 +52,7 @@ or another computer on the network.</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L39">lineno 39</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L26">lineno 26</a>
 </li>
 </ul></dd>
 </dl>
@@ -77,7 +77,7 @@ default: localhost</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L72">lineno 72</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L73">lineno 73</a>
 </li>
 </ul></dd>
 </dl>
@@ -102,7 +102,57 @@ default: random port number</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L79">lineno 79</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L80">lineno 80</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="receiever"><span class="type-signature"></span>receiever<span class="type-signature"> :OscReceiver</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Receives OSC messages from serialosc directly
+ie. not messages from actual devices</p>
+</div>
+<h5>Type:</h5>
+<ul>
+<li>
+<span class="param-type">OscReceiver</span>
+</li>
+</ul>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L33">lineno 33</a>
+</li>
+</ul></dd>
+</dl>
+</dd>
+<dt>
+<h4 class="name" id="serialoscEmitter"><span class="type-signature"></span>serialoscEmitter<span class="type-signature"> :OscEmitter</span></h4>
+</dt>
+<dd>
+<div class="description">
+<p>Sends OSC messages to serialosc server directly
+ie. not messages to actual devices</p>
+</div>
+<h5>Type:</h5>
+<ul>
+<li>
+<span class="param-type">OscEmitter</span>
+</li>
+</ul>
+<dl class="details">
+<dt class="tag-source">Source:</dt>
+<dd class="tag-source"><ul class="dummy">
+<li>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
+<span>, </span>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L40">lineno 40</a>
 </li>
 </ul></dd>
 </dl>
@@ -127,7 +177,7 @@ default: localhost</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L86">lineno 86</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L87">lineno 87</a>
 </li>
 </ul></dd>
 </dl>
@@ -152,7 +202,7 @@ default: 12002</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L93">lineno 93</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L94">lineno 94</a>
 </li>
 </ul></dd>
 </dl>
@@ -177,7 +227,7 @@ default: true</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L100">lineno 100</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L101">lineno 101</a>
 </li>
 </ul></dd>
 </dl>
@@ -226,7 +276,7 @@ opts.serialoscPort -- the port serialosc is listening on
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L64">lineno 64</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L65">lineno 65</a>
 </li>
 </ul></dd>
 </dl>

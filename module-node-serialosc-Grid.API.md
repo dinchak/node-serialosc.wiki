@@ -23,7 +23,7 @@ Grid
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L12">lineno 12</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L13">lineno 13</a>
 </li>
 </ul></dd>
 </dl>
@@ -45,7 +45,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L29">lineno 29</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L33">lineno 33</a>
 </li>
 </ul></dd>
 </dl>
@@ -82,7 +82,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L88">lineno 88</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L92">lineno 92</a>
 </li>
 </ul></dd>
 </dl>
@@ -134,7 +134,7 @@ You can send an optional 4th argument for the 2nd quad bitmask</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L193">lineno 193</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L197">lineno 197</a>
 </li>
 </ul></dd>
 </dl>
@@ -171,7 +171,7 @@ You can send an optional 4th argument for the 2nd quad bitmask</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L223">lineno 223</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L227">lineno 227</a>
 </li>
 </ul></dd>
 </dl>
@@ -208,7 +208,7 @@ You can send an optional 4th argument for the 2nd quad bitmask</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L272">lineno 272</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L276">lineno 276</a>
 </li>
 </ul></dd>
 </dl>
@@ -260,7 +260,7 @@ You can send an optional 4th argument for the 2nd quad bitmask</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L358">lineno 358</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L362">lineno 362</a>
 </li>
 </ul></dd>
 </dl>
@@ -321,7 +321,7 @@ You can send an optional 4th argument for the 2nd quad bitmask</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L300">lineno 300</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L304">lineno 304</a>
 </li>
 </ul></dd>
 </dl>
@@ -373,7 +373,7 @@ You can send an optional 4th argument for the 2nd quad bitmask</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L329">lineno 329</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L333">lineno 333</a>
 </li>
 </ul></dd>
 </dl>
@@ -413,7 +413,7 @@ set({x: x, y: y, i: l});</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L243">lineno 243</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L247">lineno 247</a>
 </li>
 </ul></dd>
 </dl>
@@ -479,7 +479,7 @@ Can be called two ways:</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L122">lineno 122</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L126">lineno 126</a>
 </li>
 </ul></dd>
 </dl>
@@ -498,7 +498,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L20">lineno 20</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L24">lineno 24</a>
 </li>
 </ul></dd>
 </dl>
@@ -550,7 +550,7 @@ You can send an optional 4th argument for the 2nd quad bitmask</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L160">lineno 160</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L164">lineno 164</a>
 </li>
 </ul></dd>
 </dl>
@@ -590,7 +590,7 @@ set({x: x, y: y, s: s});</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L59">lineno 59</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L63">lineno 63</a>
 </li>
 </ul></dd>
 </dl>
@@ -634,7 +634,7 @@ set({x: x, y: y, s: s});</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js">lib/grid.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L384">lineno 384</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/grid.js#L388">lineno 388</a>
 </li>
 </ul></dd>
 </dl>

@@ -37,59 +37,6 @@ node-serialosc
 <dt><a href="module-node-serialosc-SerialOSC.html">SerialOSC</a></dt>
 <dd></dd>
 </dl>
-<h3 class="subsection-title">Members</h3>
-<dl>
-<dt>
-<h4 class="name" id="receiver"><span class="type-signature">&lt;inner> </span>receiver<span class="type-signature"> :OscReceiver</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Receives OSC messages from serialosc directly
-ie. not messages from actual devices</p>
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">OscReceiver</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L18">lineno 18</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscEmitter"><span class="type-signature">&lt;inner> </span>serialoscEmitter<span class="type-signature"> :OscEmitter</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Sends OSC messages to serialosc server directly
-ie. not messages to actual devices</p>
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">OscEmitter</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L25">lineno 25</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-</dl>
 </article>
 </section>
 <section>
@@ -127,59 +74,6 @@ node-serialosc
 <dd></dd>
 <dt><a href="module-node-serialosc-SerialOSC.html">SerialOSC</a></dt>
 <dd></dd>
-</dl>
-<h3 class="subsection-title">Members</h3>
-<dl>
-<dt>
-<h4 class="name" id="receiver"><span class="type-signature">&lt;inner> </span>receiver<span class="type-signature"> :OscReceiver</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Receives OSC messages from serialosc directly
-ie. not messages from actual devices</p>
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">OscReceiver</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L18">lineno 18</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscEmitter"><span class="type-signature">&lt;inner> </span>serialoscEmitter<span class="type-signature"> :OscEmitter</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Sends OSC messages to serialosc server directly
-ie. not messages to actual devices</p>
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">OscEmitter</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L25">lineno 25</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
 </dl>
 </article>
 </section>
@@ -219,59 +113,6 @@ node-serialosc
 <dt><a href="module-node-serialosc-SerialOSC.html">SerialOSC</a></dt>
 <dd></dd>
 </dl>
-<h3 class="subsection-title">Members</h3>
-<dl>
-<dt>
-<h4 class="name" id="receiver"><span class="type-signature">&lt;inner> </span>receiver<span class="type-signature"> :OscReceiver</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Receives OSC messages from serialosc directly
-ie. not messages from actual devices</p>
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">OscReceiver</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L18">lineno 18</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscEmitter"><span class="type-signature">&lt;inner> </span>serialoscEmitter<span class="type-signature"> :OscEmitter</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Sends OSC messages to serialosc server directly
-ie. not messages to actual devices</p>
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">OscEmitter</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L25">lineno 25</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-</dl>
 </article>
 </section>
 <section>
@@ -309,59 +150,6 @@ node-serialosc
 <dd></dd>
 <dt><a href="module-node-serialosc-SerialOSC.html">SerialOSC</a></dt>
 <dd></dd>
-</dl>
-<h3 class="subsection-title">Members</h3>
-<dl>
-<dt>
-<h4 class="name" id="receiver"><span class="type-signature">&lt;inner> </span>receiver<span class="type-signature"> :OscReceiver</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Receives OSC messages from serialosc directly
-ie. not messages from actual devices</p>
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">OscReceiver</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L18">lineno 18</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
-<dt>
-<h4 class="name" id="serialoscEmitter"><span class="type-signature">&lt;inner> </span>serialoscEmitter<span class="type-signature"> :OscEmitter</span></h4>
-</dt>
-<dd>
-<div class="description">
-<p>Sends OSC messages to serialosc server directly
-ie. not messages to actual devices</p>
-</div>
-<h5>Type:</h5>
-<ul>
-<li>
-<span class="param-type">OscEmitter</span>
-</li>
-</ul>
-<dl class="details">
-<dt class="tag-source">Source:</dt>
-<dd class="tag-source"><ul class="dummy">
-<li>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js">serialosc.js</a>
-<span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/serialosc.js#L25">lineno 25</a>
-</li>
-</ul></dd>
-</dl>
-</dd>
 </dl>
 </article>
 </section>

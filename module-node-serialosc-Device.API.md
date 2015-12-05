@@ -37,7 +37,7 @@ connected  - true after device is ready to use</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L32">lineno 32</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L33">lineno 33</a>
 </li>
 </ul></dd>
 </dl>
@@ -77,7 +77,7 @@ connected  - true after device is ready to use</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L43">lineno 43</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L45">lineno 45</a>
 </li>
 </ul></dd>
 </dl>
@@ -114,7 +114,7 @@ connected  - true after device is ready to use</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L172">lineno 172</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L184">lineno 184</a>
 </li>
 </ul></dd>
 </dl>
@@ -135,7 +135,7 @@ Send /sys/info to get device information</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L66">lineno 66</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L68">lineno 68</a>
 </li>
 </ul></dd>
 </dl>
@@ -153,7 +153,7 @@ Send /sys/info to get device information</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js">lib/device.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L164">lineno 164</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/device.js#L176">lineno 176</a>
 </li>
 </ul></dd>
 </dl>

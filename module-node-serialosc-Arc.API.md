@@ -23,7 +23,7 @@ Arc
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js">lib/arc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L12">lineno 12</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L13">lineno 13</a>
 </li>
 </ul></dd>
 </dl>
@@ -45,7 +45,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js">lib/arc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L29">lineno 29</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L33">lineno 33</a>
 </li>
 </ul></dd>
 </dl>
@@ -89,7 +89,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js">lib/arc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L82">lineno 82</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L86">lineno 86</a>
 </li>
 </ul></dd>
 </dl>
@@ -133,7 +133,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js">lib/arc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L101">lineno 101</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L105">lineno 105</a>
 </li>
 </ul></dd>
 </dl>
@@ -191,7 +191,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js">lib/arc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L125">lineno 125</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L129">lineno 129</a>
 </li>
 </ul></dd>
 </dl>
@@ -210,7 +210,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js">lib/arc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L20">lineno 20</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L24">lineno 24</a>
 </li>
 </ul></dd>
 </dl>
@@ -248,7 +248,7 @@ Called when the prefix is changed</p>
 <li>
 <a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js">lib/arc.js</a>
 <span>, </span>
-<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L52">lineno 52</a>
+<a href="https://github.com/dinchak/node-serialosc/blob/master/lib/arc.js#L56">lineno 56</a>
 </li>
 </ul></dd>
 </dl>
